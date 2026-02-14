@@ -1,8 +1,7 @@
-import Link from "next/link";
 import styled from "styled-components";
-import Footer from "../components/dashboard/Footer";
-import Header from "../components/dashboard/Header";
-import { PageContainerFlex } from "../components/dashboard/PageContainer";
+import Footer from "../components/ui/Footer";
+import Header from "../components/ui/Header";
+import { PageContainerFlex } from "../components/ui/PageContainer";
 
 const Content = styled.main`
   flex-grow: 1;
