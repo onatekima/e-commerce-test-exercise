@@ -1,18 +1,10 @@
 import styled from "styled-components";
 import Footer from "../components/ui/Footer";
 import Header from "../components/ui/Header";
-import { PageContainerFlex } from "../components/ui/PageContainer";
-
-const Content = styled.main`
-  flex-grow: 1;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-`;
+import { Content, PageContainerFlex } from "../components/ui/PageContainer";
 
 const Title = styled.h1`
-  font-size: 1.8rem;
+  font-size: 24px;
 `;
 
 const Text = styled.p`

@@ -3,6 +3,25 @@
 import styled from "styled-components";
 import { BrandMark, BrandText } from "./Brand";
 
+const Wrapper = styled.footer`
+  border-top: 1px solid var(--color-gray);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+`;
+
+const Brand = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 8px;
+`;
+
+const Note = styled.div`
+  color: var(--color-gray);
+  font-size: 14px;
+`;
+
 export default function Footer() {
   return (
     <Wrapper>
@@ -14,22 +33,3 @@ export default function Footer() {
     </Wrapper>
   );
 }
-
-const Wrapper = styled.footer`
-  border-top: 1px solid var(--color-gray);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-`;
-
-const Brand = styled.div`
-  display: flex;
-  align-items: center;
-  gap: 12px;
-`;
-
-const Note = styled.div`
-  color: var(--color-gray);
-  font-size: 0.85rem;
-`;
